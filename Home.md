@@ -7,5 +7,4 @@ Este trabajo se irá actualizando y desarrollando a lo largo del cuatrimestre (F
 
 ### Modificaciones para el 25/03/2025
 - Se ha aplicado web responsive para la web
-- Se han añadido los videos en formato webm
 - Se ha actualizado la wiki
