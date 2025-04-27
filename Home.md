@@ -4,7 +4,3 @@ Bienvenidos al trabajo de la asignatura **21753. Gestió i Distribució de la In
 -   Matías Ponseti Martorell. 
 
 Este trabajo se irá actualizando y desarrollando a lo largo del cuatrimestre (Febrero - Junio/Julio), por lo que es importante mantenerlo actualizado.
-
-### Modificaciones para el 25/03/2025
-- Se ha aplicado web responsive para la web
-- Se ha actualizado la wiki
